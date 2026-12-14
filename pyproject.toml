@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evisetop-core"
+version = "0.3.0"
+description = "Composable regional evidence lattice for incomplete multimodal BraTS segmentation"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.7",
+  "numpy>=1.24",
+  "nibabel>=5.1",
+  "scipy>=1.10",
+  "tqdm>=4.66",
+]
+
+[tool.setuptools.packages.find]
+include = ["evisetop*"]
